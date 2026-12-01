@@ -2,7 +2,7 @@
 
 Regenerates the corrected labels of the IoT-23 dataset described in:
 
-R. Atwah, "Hidden in the Benign Class: A Packet-Verified Audit of Label Errors in the IoT-23 Dataset and Their Impact on Machine-Learning Intrusion Detection," submitted to *IEEE Access*, 2026.
+R. J. Atwah, "Hidden in the Benign Class: A Packet-Verified Audit of Label Errors in the IoT-23 Dataset and Their Impact on Machine-Learning Intrusion Detection," submitted to *IEEE Access*, 2026.
 
 In the malware captures of IoT-23, 30.2 million benign-labeled flows (97.8% of benign flows in those captures) are horizontal scans from the infected host. This script finds them with the paper's pre-specified scan signature and relabels them as malicious. All other labels are unchanged.
 
